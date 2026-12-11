@@ -30,7 +30,7 @@
       <rect x="1" y="1" width="278" height="188" rx="16" fill="#1D4ED8"
             style="opacity:0;animation:riseIn 0.45s ease forwards 1.05s" />
       <text x="24" y="38" class="mono" font-size="12" font-weight="700" fill="#FFFFFF" opacity="0.85">BUILD ↗</text>
-      <text x="24" y="114" class="serif" font-size="44" font-weight="700" fill="#FFFFFF">05</text>
+      <text x="24" y="114" class="serif" font-size="44" font-weight="700" fill="#FFFFFF">06</text>
       <text x="24" y="146" class="sans" font-size="16" font-weight="600" fill="#FFFFFF">Public Repos</text>
       <text x="24" y="168" class="mono" font-size="11" fill="#FFFFFF" opacity="0.85">github.com/SamarSharma26</text>
     </svg>
